@@ -1,5 +1,14 @@
 This is going to be the page for the content including APP06, which is a small game which I've coded using pygame
 
+
+GENERAL FEATURES OF MY GAME:
+
+1. The player is able to move around with arrow keys.
+2. The player can shoot using left mouse click
+3. Coins are able to be collected to tally up the score
+4. Enemies chase the player doing 25 health per hit. They're similar to the creepers from minecraft.
+5. You can either lose or win depending on how you play the game. You win by completing all 5 wvaes, you lose by dying.
+
 SCREENSHOT OF THE FULL COMPLETED GAME.
 
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/b8b624bc-9d08-4ad3-a4de-e55f57b4b8ad)

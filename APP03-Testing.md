@@ -20,3 +20,13 @@ EVALUATION.
 4. Another improvement I've made is that it shows the minimum, maximum and mean mark of the students.
 5. An extension however I'd personally add, is the ability for the user to enter the different student names however I didn't want to overcomplicate my code.
 
+
+### **UML USE CASE DIAGRAM:**
+
+![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/202e7d03-e06d-475b-be4a-1f7af61c5491)
+
+**### UML CLASS DIAGRAM**
+
+![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/38cbf8c4-203c-4e50-968a-48b1bcf3d8ad)
+
+

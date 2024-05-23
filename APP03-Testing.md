@@ -1,6 +1,7 @@
 CONSOLE SCREEN SHOT TESTING
 
 Every student has failed.
+
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/628eb322-f100-488a-9a68-a4897ac13c2d)
 
 Varying student inputs and test results.

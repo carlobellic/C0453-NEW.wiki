@@ -23,3 +23,9 @@ UML ACTIVITY DIAGRAM
 
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/14a48a74-f60a-47f9-8953-5aa12938376f)
 
+
+UML CLASS DIAGRAM
+
+![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/05721af3-0da1-4688-b660-78aadb9e0184)
+
+

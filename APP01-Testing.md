@@ -23,9 +23,14 @@ APP01 SCREENSHOT TESTING 3
 
 | Test No | Data Entered   | Expected Result  | Actual Result    | Comments   |
 |---------|----------------|------------------|------------------|------------|
-| 1       | Sample Data 1  | Expected Result 1| Actual Result 1  | Comment 1  |
+| 1       | 23 Miles  | Expected Result 1| Actual Result 1  | Comment 1  |
 | 2       | Sample Data 2  | Expected Result 2| Actual Result 2  | Comment 2  |
-<!-- Add more rows as needed -->
+| 3       | Sample Data 2  | Expected Result 2| Actual Result 2  | Comment 2  |
+| 4       | Sample Data 2  | Expected Result 2| Actual Result 2  | Comment 2  |
+| 5       | Sample Data 2  | Expected Result 2| Actual Result 2  | Comment 2  |
+| 6       | Sample Data 2  | Expected Result 2| Actual Result 2  | Comment 2  |
+
+
 
 
 

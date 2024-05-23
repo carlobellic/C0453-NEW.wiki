@@ -21,6 +21,13 @@ APP01 SCREENSHOT TESTING 3
 
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/c3d3d614-a554-4d5d-b02c-d13aa40020cd)
 
+| Test No | Data Entered   | Expected Result  | Actual Result    | Comments   |
+|---------|----------------|------------------|------------------|------------|
+| 1       | Sample Data 1  | Expected Result 1| Actual Result 1  | Comment 1  |
+| 2       | Sample Data 2  | Expected Result 2| Actual Result 2  | Comment 2  |
+<!-- Add more rows as needed -->
+
+
 
 
 

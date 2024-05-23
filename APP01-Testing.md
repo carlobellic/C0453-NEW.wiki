@@ -1,5 +1,11 @@
 Here below you will find some testing screenshots involving App01, which is a distance converter involving  miles and feet.
 
+ 
+**UML DIAGRAM **
+
+![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/5da2883c-d0fa-4b8d-888e-a56f0585824d)
+
+
 As well as this, I've included a class diagram showing the steps of the program.
 
 APP01 SCREENSHOT TESTING 1

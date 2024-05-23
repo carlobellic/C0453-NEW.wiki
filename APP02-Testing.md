@@ -17,5 +17,9 @@ ENTERING AN INVALID ANSWER
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/b7c8c75b-3987-495a-99b4-3a4c376c4c4a)
 
 
+
+UML ACTIVITY DIAGRAM
+
+
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/14a48a74-f60a-47f9-8953-5aa12938376f)
 

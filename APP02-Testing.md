@@ -29,3 +29,12 @@ UML CLASS DIAGRAM
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/05721af3-0da1-4688-b660-78aadb9e0184)
 
 
+Evaluation:
+
+1. A limitation is that it can't be imperial or metric
+2. A good thing about this program is it takes you back to the main menu after getting your answer
+3. A limitation is there is no mobile phone app version of this code
+4. As well as this, it does not display any extra risks using BAME as it's a simple program.
+5. Something which I could include for next time is maybe the ability to enter multiple results.
+
+

@@ -23,9 +23,9 @@ APP01 SCREENSHOT TESTING 3
 
 | Test No | Data Entered   | Expected Result  | Actual Result    | Comments   |
 |---------|----------------|------------------|------------------|------------|
-| 1       | 23 Miles to Feet  | 121440 feet| Actual Result 1  | Comment 1  |
-| 2       | 22222 Feet to Miles | 4.208 Miles| Actual Result 2  | Comment 2  |
-| 3       | 57 Miles to Feet | 300960 feet| Actual Result 2  | Comment 2  |
+| 1       | 23 Miles to Feet  | 121440 feet|   |  |
+| 2       | 22222 Feet to Miles | 4.208 Miles|  |  |
+| 3       | 57 Miles to Feet | 300960 feet|   |  |
 
 
 

@@ -12,3 +12,11 @@ Program stopping if a non-number is not entered
 
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/5bdc62cc-e86a-453e-94db-881eeeb0aca3)
 
+EVALUATION.
+
+1. An improvement I've made is showing a percentage of people in each grade boundary.
+2. A limitation however is sometimes the program may crash if you don't enter the correct unit.
+3. An extension I've made as well is that the program takes you directly back to the program selection menu once complete
+4. Another improvement I've made is that it shows the minimum, maximum and mean mark of the students.
+5. An extension however I'd personally add, is the ability for the user to enter the different student names however I didn't want to overcomplicate my code.
+

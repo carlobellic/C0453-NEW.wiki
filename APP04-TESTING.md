@@ -29,6 +29,13 @@ RETURNING TO MAIN MENU
 
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/189e341e-8581-48ab-a453-7a5ff666ad86)
 
+EVALUATION:
+1. An extension that could be added to the program is potentially adding the ability to like a post and selecting which post to like
+2. A limitation of the post is you can't actually insert images, you can only insert the images file name.
+3. An extension that could also be made is potentially being able to delete a post.
+4. An improvement that I've made is instead of being able to see how long the post was in a timespan, it shows you exactly what time the post was made.
+5. A limitation as well is you can't add any custom characters into the code or it will break.
+
 
 
 

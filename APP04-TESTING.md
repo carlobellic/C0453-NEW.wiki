@@ -16,7 +16,6 @@ SELECTING THE PROGRAM:
 ADDING A POST TO THE BOARD: 
 
 ![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/59def29f-d2fc-450a-a871-0da87af64dea)
-![image](https://github.com/carlobellic/C0453-NEW/assets/145754932/59def29f-d2fc-450a-a871-0da87af64dea)
 
 
 

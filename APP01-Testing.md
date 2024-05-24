@@ -36,6 +36,12 @@ APP01 SCREENSHOT TESTING 3
 | 1       | 23 Miles to Feet  | 121440 feet|   |  |
 | 2       | 22222 Feet to Miles | 4.208 Miles|  |  |
 | 3       | 57 Miles to Feet | 300960 feet|   |  |
+| 4      | 25 Feet to Miles | 0.0047 miles |   |  |
+| 5     | 300 Feet to Miles | 0.0568 miles |   |  |
+| 6 | 20 Miles to Feet | 105600 feet |   |  |
+
+
+
 
 
 
